@@ -9,9 +9,10 @@ dist/
 .next/
 out/
 
+# Test/coverage output
+coverage/
+
 # Environment
-.env
-.env.local
 .env.*.local
 .env.testnet
 
@@ -20,11 +21,17 @@ out/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 .claude/
 .cargo/
+.kilo/
+.kilocode/
+.opencode
+
+# Generated test output
+# Soroban writes these on every `cargo test` run; they are build output,
+# regenerated locally and never read by the build or CI.
 test_snapshots/
 tools/sim/reports/*.json
-.opencode
+config.bat
